@@ -1,0 +1,7 @@
+/**:
+  ros__parameters:
+    output_dir: data/recordings
+    file_prefix: keyboard_lidar_run
+    expected_points: 360
+    frame_stride: 1
+

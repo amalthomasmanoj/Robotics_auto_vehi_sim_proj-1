@@ -1,0 +1,8 @@
+/**:
+  ros__parameters:
+    prediction_interval_sec: 0.12
+    constant_linear_speed: 0.35
+    max_abs_turn: 1.2
+    emergency_stop_distance: 0.45
+    front_sector_degrees: 40.0
+
